@@ -1,6 +1,10 @@
-﻿# Mohammad Ahmad Ezzat — Portfolio
+# Mohammad Ahmad Ezzat — Portfolio
 
-A responsive, dependency-free portfolio covering robotics, computer vision, machine learning, and software projects. Built with HTML, CSS, and JavaScript for GitHub Pages.
+A freelance portfolio offering websites, small business apps, and AI prototypes, with a complete project portfolio. Built with HTML, CSS, and JavaScript for GitHub Pages.
+
+The design follows the existing Nebrix Commerce OS brand: navy `#0a0f23`, blue `#1e3cff`, cyan `#00e5ff`, violet `#7a3cff`, and silver `#f2f4f8`. DM Sans and Manrope load from Google Fonts with local sans-serif fallbacks. The site keeps Mohammad Ezzat as the personal freelance identity.
+
+The page includes services, projects, an introduction, a three-step working process, and LinkedIn contact links. Project descriptions identify personal/university work and preserve contribution credits and planning-stage status.
 
 ## Preview locally
 
