@@ -1,17 +1,27 @@
-# Mohammad Ahmad Ezzat Portfolio
+﻿# Mohammad Ahmad Ezzat — Portfolio
 
-Static portfolio website for GitHub Pages.
+A responsive, dependency-free portfolio covering robotics, computer vision, machine learning, and software projects. Built with HTML, CSS, and JavaScript for GitHub Pages.
+
+## Preview locally
+
+Open `index.html` directly, or serve the folder:
+
+```powershell
+python -m http.server 8000
+```
+
+Then open http://localhost:8000.
+
+## Projects
+
+Includes TRAX, SAR Slick Lab, MNIST Digit Recognizer, Commerce OS, Cube Guide (public preview), FoodCare, Brain Tumor Detection (planning stage), and this portfolio. Descriptions and contribution notes are based on the public repository READMEs. The GitHub profile README repository is represented by the profile link rather than a separate project card.
+
+Project artwork is illustrative CSS, not product screenshots. All project content is in `index.html`, so projects remain readable without JavaScript. `script.js` adds category filters and the current footer year. No API tokens, runtime requests for project data, or build process are required.
+
+## Update content
+
+Add or edit a `.project-card` in `index.html`. Set `data-category` to `ai` or `software`, and update the initial `#project-count` text. Keep project status and contribution statements accurate. Styles and responsive breakpoints are in `styles.css`.
 
 ## Deploy
 
-This site is designed to run directly from the repository root:
-
-1. Push the repo to GitHub.
-2. Open the repository settings.
-3. Go to Pages.
-4. Choose `Deploy from a branch`.
-5. Select `main` and `/root`.
-
-The expected public URL is:
-
-`https://mohamxd777.github.io/portfolio/`
+In GitHub repository Settings → Pages, select **Deploy from a branch**, then **main** and **/ (root)**. The site is expected at https://mohamxd777.github.io/portfolio/ after publishing.
