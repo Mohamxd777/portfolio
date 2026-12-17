@@ -29,3 +29,7 @@ Add or edit a `.project-card` in `index.html`. Set `data-category` to `ai` or `s
 ## Deploy
 
 In GitHub repository Settings → Pages, select **Deploy from a branch**, then **main** and **/ (root)**. The site is expected at https://mohamxd777.github.io/portfolio/ after publishing.
+
+## Appearance
+
+Use the Dark theme toggle in the header to switch between light and dark appearances. The site follows the system preference until a theme is chosen, then remembers that choice in browser storage when available. `theme.js` applies the preference before CSS loads to avoid a flash of the wrong theme.

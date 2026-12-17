@@ -1394,3 +1394,63 @@ nav a { color: #364158; }
   .contact-section { padding: 27px 22px; }
   .contact-section h2 { font-size: 41px; }
 }
+
+/* Theme preference is applied before the stylesheet loads. */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  color: var(--ink);
+  background: var(--panel);
+  cursor: pointer;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.theme-toggle[hidden] { display: none; }
+.theme-toggle:hover { border-color: var(--lime); }
+.theme-toggle[aria-pressed="true"] { background: #23325b; border-color: #7189c9; }
+.theme-icon { font-size: 20px; line-height: 1; }
+:root[data-theme="dark"] {
+  --bg: #0a0f23;
+  --panel: #131c35;
+  --ink: #eef2ff;
+  --muted: #b1bdd6;
+  --line: #2d3a58;
+  --lime: #91b5ff;
+  color-scheme: dark;
+}
+[data-theme="dark"] nav a:not(.nav-contact) { color: #c8d5ef; }
+[data-theme="dark"] .hero .eyebrow,
+[data-theme="dark"] .project-type { color: #a8baff; }
+[data-theme="dark"] .hero em {
+  background-image: linear-gradient(100deg, #94bbff, #c5a1ff);
+}
+[data-theme="dark"] .status-dot { background: #00e5ff; }
+[data-theme="dark"] .intro-card,
+[data-theme="dark"] .discipline-strip,
+[data-theme="dark"] .service-card,
+[data-theme="dark"] .featured { background: var(--panel); }
+[data-theme="dark"] .discipline-strip .wrap { color: #c2cde5; }
+[data-theme="dark"] .service-card a,
+[data-theme="dark"] .process-grid li > span { color: #9bbcff; }
+[data-theme="dark"] .service-icon { background: #243460; color: #abc6ff; }
+[data-theme="dark"] .service-card:nth-child(2) .service-icon { background: #342453; color: #d1afff; }
+[data-theme="dark"] .service-card:nth-child(3) .service-icon { background: #123f4d; color: #80eaff; }
+[data-theme="dark"] .filters button[aria-pressed="true"] { background: #1e3cff; color: white; }
+[data-theme="dark"] .project-card:hover { border-color: #91a6ed; }
+[data-theme="dark"] .portfolio-mark { color: #91b5ff25; }
+[data-theme="dark"] .process-grid li { border-color: #3d4f81; }
+[data-theme="dark"] .intro-card { box-shadow: 0 20px 65px #0003; }
+@media (max-width: 760px) {
+  .site-header { height: auto; min-height: 94px; flex-wrap: wrap; padding-block: 18px; gap: 16px; }
+  .site-header nav { flex-wrap: wrap; gap: 14px; }
+}
+@media (max-width: 480px) {
+  .site-header nav { width: 100%; justify-content: space-between; gap: 8px; }
+  .theme-toggle { padding: 8px; font-size: 11px; }
+}
